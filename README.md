@@ -1,9 +1,7 @@
-# Udacity-AWS--AI-Programming-with-Python-Nanodegree--Project-Create-Your-Own-Image-Classifier
-PyTorch flower image classifier built for the Udacity / AWS AI &amp; ML Scholarship AI Programming with Python Nanodegree, including Jupyter notebook exploration, data/model utilities, and category mappings.
+# Udacity AWS AI ML Scholarship Program <br> AI Programming with Python Nanodegree
+# Project - Create Your Own Image Classifier
 
-# Create Your Own Image Classifier
-
-A project submission for the **AWS AI & ML Scholarship Program — AI Programming with Python Nanodegree**, focused on building and running a deep learning image classifier using PyTorch and category label mappings (`cat_to_name.json`).
+PyTorch flower image classifier project submission for the Udacity / AWS AI & ML Scholarship AI Programming with Python Nanodegree, featuring Jupyter notebook exploration, data/model utilities, and category label mappings (cat_to_name.json).
 
 ## Project Structure
 
