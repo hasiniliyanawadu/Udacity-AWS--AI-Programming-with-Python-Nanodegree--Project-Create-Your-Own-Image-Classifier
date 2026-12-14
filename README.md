@@ -37,11 +37,11 @@ Has362-AI-Programming-with-Python-Final-Project-Own-Image-Classifier--26760f8/
 
 ## Getting Started
 
-1. **Extract and enter the project folder**
-   Unzip `4366231-create-your-own-image-classifier.zip` and navigate into the project directory:
+1. **Clone the repository and navigate to the project subfolder**
+   Clone the repository and enter the `Final Project_Own Image Classifier` directory:
    ```bash
-   unzip 4366231-create-your-own-image-classifier.zip
-   cd Has362-AI-Programming-with-Python-Final-Project-Own-Image-Classifier--26760f8
+   git clone [https://github.com/hasiniliyanawadu/Udacity-AWS--AI-Programming-with-Python-Nanodegree--Project-Create-Your-Own-Image-Classifier.git](https://github.com/hasiniliyanawadu/Udacity-AWS--AI-Programming-with-Python-Nanodegree--Project-Create-Your-Own-Image-Classifier.git)
+   cd "Udacity-AWS--AI-Programming-with-Python-Nanodegree--Project-Create-Your-Own-Image-Classifier/Final Project_Own Image Classifier"
    ```
 
 2. **Set up your Python environment**
@@ -66,4 +66,3 @@ git push -u origin main
 ## Acknowledgments
 
 - **AWS AI & ML Scholarship Program** and **Udacity** (*AI Programming with Python Nanodegree*) for the project framework and guidelines.
-````[cite: 1]
